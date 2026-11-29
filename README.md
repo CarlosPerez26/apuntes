@@ -21,6 +21,12 @@ La primera versión (v0.1) estará orientada a establecer los fundamentos de una
 
 El conjunto exacto de funcionalidades de esta primera versión todavía está por definir. Entre las decisiones pendientes se encuentran los tipos de bloques de contenido, la búsqueda local y el sistema de deshacer y rehacer.
 
+### Modelo de páginas
+
+- **Establecido:** se adopta el **modelo directo**, donde las páginas pueden contener subpáginas mediante una referencia opcional a una página padre (`parent_id`), sin carpetas independientes.
+- **Establecido:** los metadatos y la ubicación jerárquica de cada página se tratan de forma independiente respecto a su contenido interno.
+- **Por definir:** formato de almacenamiento del contenido de cada página, reglas de orden entre páginas hermanas, prevención de ciclos al mover páginas y comportamiento de papelera y restauración frente al borrado directo.
+
 ### Fuera del alcance inicial
 
 No forman parte del MVP:
