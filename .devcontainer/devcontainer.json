@@ -1,0 +1,16 @@
+
+{
+  "name": "apuntes-dev",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": ".."
+  },
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind",
+  "workspaceFolder": "/workspace",
+  "containerEnv": {
+      "WAYLAND_DISPLAY": "${localEnv:WAYLAND_DISPLAY}",
+      "DISPLAY": "${localEnv:DISPLAY}",
+      "XDG_RUNTIME_DIR": "/tmp/xdg-runtime",
+      "RUST_BACKTRACE": "1"
+  }
+}
